@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>A Journey of Hearts | Will you be my Valentine?</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&amp;family=Montserrat:ital,wght@0,300;0,400;0,600;1,300&amp;family=Playfair+Display:ital,wght@0,600;1,600&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#5e2d2d", // Dark brown/burgundy from the text
+                        accent: "#f8e1e1",  // Soft pink background
+                        "background-light": "#fdf2f2",
+                        "background-dark": "#1a0f0f",
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        body: ["Montserrat", "sans-serif"],
+                        accent: ["Dancing Script", "cursive"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "1rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        .no-button {
+            transition: all 0.2s ease-out;
+            position: relative;
+        }
+
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .heart-bg {
+            background-image: radial-gradient(#ffc1cc 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+        }
+
+        .dark .heart-bg {
+            background-image: radial-gradient(#3a1e1e 0.5px, transparent 0.5px);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-primary font-body antialiased transition-colors duration-300">
+    <section
+        class="min-height-[100vh] flex flex-col items-center justify-center pt-24 pb-12 px-6 relative overflow-hidden">
+        <div class="absolute inset-0 heart-bg opacity-30 pointer-events-none"></div>
+        <h1 class="font-display text-5xl md:text-7xl mb-12 tracking-wider dark:text-pink-100">HI BABY!!</h1>
+        <div class="relative group">
+            <div
+                class="w-64 h-64 bg-accent/50 dark:bg-primary/20 rounded-3xl flex items-center justify-center p-8 animate-float shadow-xl backdrop-blur-sm">
+                <img alt="Two cute bears illustration"
+                    class="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal rounded-2xl"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyiPwsaPMb96_lyzsnv_Rtv5Yql8LK5OSZ8RJr3JHk-Wu4nCOkyuDyh-RJvd2rhbLT884kN_gfIdhhaF3OBdiof24LdoVgq-SCtNzjq4g04sMXik96JZ_x5lfvRfQ6_6n3UCiumkLTqwXpNXjJxvyGW64ZwUWnHxW7i5LJ5qdq1hE0G-JGUKVzqDBH2vXiiudy3MIbckiYYSF0zHfOE6-4NwbiSVuBytcTQb--naiqQORJvlGctGirJd9sNwfWV9y-P77XiMZq7g" />
+            </div>
+            <span class="material-icons absolute -top-4 -right-4 text-red-400 text-3xl animate-pulse">favorite</span>
+            <span class="material-icons absolute -bottom-4 -left-4 text-red-300 text-2xl animate-bounce">favorite</span>
+        </div>
+        <a class="mt-20 flex flex-col items-center gap-2 hover:opacity-70 transition-opacity" href="#letter">
+            <span class="text-xs uppercase tracking-[0.3em] font-light">Scroll Down</span>
+            <span class="material-icons text-3xl">expand_circle_down</span>
+        </a>
+    </section>
+    <section class="max-w-3xl mx-auto px-8 py-24 text-center leading-relaxed" id="letter">
+        <div class="space-y-8 text-lg md:text-xl font-light dark:text-pink-50">
+            <p>
+                Love is not found in grand gestures alone. It lives in the quiet moments
+                <span class="font-accent italic text-red-500 text-2xl">in the space between heartbeats</span>,
+                in the gentle touch of a hand, in the vulnerability of being truly seen, the week we spent together, or
+                the unhealthy number of times you stare at me.
+            </p>
+            <p>
+                Every connection begins with a choice and a chance. The choice to open your heart. The choice to be
+                present.
+                <span class="italic opacity-80 block mt-4">"The choice to believe in possibility, and the chance that
+                    you gave me to show that truly love exist in every sense of the word and you are very deserving of
+                    that love despite the distance."</span>
+            </p>
+            <p>
+                In a world that moves too fast, we create sanctuaries of intimacy where authentic connection thrives.
+                Where every moment matters, they said always find a reason to come back home and I'm here to say that
+                home is with you...has always been and always would be.
+            </p>
+        </div>
+        <div class="mt-16 flex justify-center">
+            <a class="hover:opacity-70 transition-opacity" href="#gallery">
+                <span class="material-icons text-3xl">expand_circle_down</span>
+            </a>
+        </div>
+    </section>
+    <section class="py-24 bg-pink-50/50 dark:bg-black/20 overflow-hidden" id="gallery">
+        <div class="max-w-full">
+            <h2 class="text-xs uppercase tracking-[0.4em] font-light text-center mb-16 opacity-60">MY MEMORY OF YOU</h2>
+
+            <div class="relative flex overflow-x-hidden">
+                <div class="flex animate-marquee whitespace-nowrap py-12">
+                    <div class="flex gap-6 px-3">
+                        <div
+                            class="w-64 md:w-80 aspect-[3/4] overflow-hidden rounded-3xl shadow-xl transition-transform hover:scale-105">
+                            <img alt="Couple memory 1" class="w-full h-full object-cover"
+                                src="https://res.cloudinary.com/dn3go3p7k/image/upload/f_webp/q_auto:best/WhatsApp_Image_2026-02-03_at_10.49.37_AM_bof820" />
+                        </div>
+                        <div
+                            class="w-64 md:w-80 aspect-[3/4] overflow-hidden rounded-3xl shadow-xl transition-transform hover:scale-105 mt-12">
+                            <img alt="Couple memory 2" class="w-full h-full object-cover grayscale"
+                                src="https://res.cloudinary.com/dn3go3p7k/image/upload/f_webp/q_auto:best/image_bngbro" />
+                        </div>
+                        <div
+                            class="w-64 md:w-80 aspect-[3/4] overflow-hidden rounded-3xl shadow-xl transition-transform hover:scale-105">
+                            <img alt="Couple memory 3" class="w-full h-full object-cover"
+                                src="https://res.cloudinary.com/dn3go3p7k/image/upload/f_webp/q_auto:best/AM_bczs7p" />
+                        </div>
+                        <div
+                            class="w-64 md:w-80 aspect-[3/4] overflow-hidden rounded-3xl shadow-xl transition-transform hover:scale-105 mt-12">
+                            <img alt="Couple memory 4" class="w-full h-full object-cover"
+                                src="https://res.cloudinary.com/dn3go3p7k/image/upload/f_webp/q_auto:best/WhatsApp_Image_2026-02-03_at_ff0va6" />
+                        </div>
+                        <div
+                            class="w-64 md:w-80 aspect-[3/4] overflow-hidden rounded-3xl shadow-xl transition-transform hover:scale-105">
+                            <img alt="Couple memory 5" class="w-full h-full object-cover"
+                                src="https://res.cloudinary.com/dn3go3p7k/image/upload/f_webp/q_auto:best/2026-02-03_at_10.59.45_AM_zrzxap" />
+                        </div>
+
+                    </div>
+
+                    <div class="flex gap-6 px-3" aria-hidden="true">
+                        <div
+                            class="w-64 md:w-80 aspect-[3/4] overflow-hidden rounded-3xl shadow-xl transition-transform hover:scale-105">
+                            <img alt="Couple memory 1" class="w-full h-full object-cover"
+                                src="https://res.cloudinary.com/dn3go3p7k/image/upload/f_webp/q_auto:best/WhatsApp_Image_2026-02-03_at_10.49.37_AM_bof820" />
+                        </div>
+                        <div
+                            class="w-64 md:w-80 aspect-[3/4] overflow-hidden rounded-3xl shadow-xl transition-transform hover:scale-105 mt-12">
+                            <img alt="Couple memory 2" class="w-full h-full object-cover grayscale"
+                                src="https://res.cloudinary.com/dn3go3p7k/image/upload/f_webp/q_auto:best/image_bngbro" />
+                        </div>
+                        <div
+                            class="w-64 md:w-80 aspect-[3/4] overflow-hidden rounded-3xl shadow-xl transition-transform hover:scale-105">
+                            <img alt="Couple memory 3" class="w-full h-full object-cover"
+                                src="https://res.cloudinary.com/dn3go3p7k/image/upload/f_webp/q_auto:best/AM_bczs7p" />
+                        </div>
+                        <div
+                            class="w-64 md:w-80 aspect-[3/4] overflow-hidden rounded-3xl shadow-xl transition-transform hover:scale-105 mt-12">
+                            <img alt="Couple memory 4" class="w-full h-full object-cover"
+                                src="https://res.cloudinary.com/dn3go3p7k/image/upload/f_webp/q_auto:best/WhatsApp_Image_2026-02-03_at_ff0va6" />
+                        </div>
+                        <div
+                            class="w-64 md:w-80 aspect-[3/4] overflow-hidden rounded-3xl shadow-xl transition-transform hover:scale-105">
+                            <img alt="Couple memory 5" class="w-full h-full object-cover"
+                                src="https://res.cloudinary.com/dn3go3p7k/image/upload/f_webp/q_auto:best/2026-02-03_at_10.59.45_AM_zrzxap" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-20 flex justify-center">
+                <a class="hover:opacity-70 transition-opacity" href="#proposal">
+                    <span class="material-icons text-3xl">expand_circle_down</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        @keyframes marquee {
+            0% {
+                transform: translateX(0%);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .animate-marquee {
+            animation: marquee 30s linear infinite;
+        }
+
+        /* Optional: Pause on hover */
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+    </style>
+    <section class="min-h-screen flex flex-col items-center justify-center px-6 py-24 text-center" id="proposal">
+        <div
+            class="w-48 h-48 bg-pink-100 dark:bg-primary/30 rounded-full flex items-center justify-center p-6 mb-12 shadow-inner">
+            <img alt="Two cute bears kissing" class="w-full h-full object-contain"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLbKOYBJGR0bhzvR94OKpWz-2v-tTKGMGCjzCIVfYokgjsImkKgMIEBTNT602ykhvCZ-vlGHDqtDx--c-Q_rYAxUzVwC3lTnRsQMqKGk9_z5ktxJUIeeeVH7CYRVH5UtNPkBBt8pY23HENycb4uQk5abF1v9TVCuOS937jGf3WBxhE_Wt6gtg_SevrljVWjjWVvoHJ38SyFWB7SHMHj-UsgXxfZ1hzeOJwNcxynsoOh0fx2TGMUBjNo3nQbgrITrh6MifWmB4fEg" />
+        </div>
+        <h2 class="font-display text-4xl md:text-5xl mb-4 dark:text-pink-100">Will you be my Valentine?</h2>
+        <p class="text-sm uppercase tracking-widest opacity-60 mb-12">The choice is yours</p>
+        <div class="flex flex-row items-center justify-center gap-6 h-16 w-full max-w-sm mx-auto">
+            <button
+                class="px-10 py-3 bg-primary text-white rounded-full font-semibold text-lg shadow-lg hover:scale-110 active:scale-95 transition-all duration-300"
+                onclick="celebrate()">
+                YES
+            </button>
+            <button
+                class="no-button px-10 py-3 border-2 border-primary/20 rounded-full font-semibold text-lg hover:bg-red-50 dark:hover:bg-red-900/20 transition-all duration-300"
+                id="noButton">
+                NO
+            </button>
+        </div>
+    </section>
+    <footer class="pb-12 text-center opacity-30 text-xs">
+        <p>Made with ❤️ for Coco</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        const noBtn = document.getElementById('noButton');
+        let moveCount = 0;
+        // The elusive "No" button
+        noBtn.addEventListener('mouseover', () => {
+            const x = Math.random() * (window.innerWidth - noBtn.offsetWidth - 100);
+            const y = Math.random() * (window.innerHeight - noBtn.offsetHeight - 100);
+            noBtn.style.position = 'fixed';
+            noBtn.style.left = `${x}px`;
+            noBtn.style.top = `${y}px`;
+            moveCount++;
+            // Make the button shrink as it moves away
+            const scale = Math.max(0.2, 1 - (moveCount * 0.1));
+            noBtn.style.transform = `scale(${scale})`;
+            if (moveCount > 8) {
+                noBtn.innerText = "Try again!";
+            }
+            if (moveCount > 12) {
+                noBtn.style.display = 'none'; // Eventually disappears
+            }
+        });
+        function celebrate() {
+            // Confetti explosion
+            const duration = 5 * 1000;
+            const animationEnd = Date.now() + duration;
+            const defaults = { startVelocity: 30, spread: 360, ticks: 60, zIndex: 0 };
+            function randomInRange(min, max) {
+                return Math.random() * (max - min) + min;
+            }
+            const interval = setInterval(function () {
+                const timeLeft = animationEnd - Date.now();
+                if (timeLeft <= 0) {
+                    return clearInterval(interval);
+                }
+                const particleCount = 50 * (timeLeft / duration);
+                // since particles fall down, start a bit higher than random
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: randomInRange(0.1, 0.3), y: Math.random() - 0.2 } }));
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: randomInRange(0.7, 0.9), y: Math.random() - 0.2 } }));
+            }, 250);
+            // Change UI state
+            document.querySelector('#proposal h2').innerText = "YAY! Can't wait! ❤️";
+            document.querySelector('#proposal p').innerText = "You've made me the happiest person!";
+            document.querySelector('.no-button').style.display = 'none';
+        }
+    </script>
+
+</body>
+
+</html>
